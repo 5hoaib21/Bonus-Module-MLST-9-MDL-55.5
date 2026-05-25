@@ -1,6 +1,11 @@
 'use client'
 // import HeavyChart from '@/components/HeavyChart';
 
+const HeavyChart = dynamic(()=> import('@/components/HeavyChart'),
+{
+    loading: () => <p>loading...</p>
+})
+import dynamic from 'next/dynamic';
 import React, { useState } from 'react';
 
 
